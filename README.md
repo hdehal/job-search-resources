@@ -100,6 +100,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 - https://remoteintech.company
 - https://remoteleaf.com
 - https://remoteok.io
+- https://remoteyes.io
 - https://remotive.io
 - https://weworkremotely.com
 - https://workingnomads.co
