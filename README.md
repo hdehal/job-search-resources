@@ -116,6 +116,7 @@ Use your LinkedIn connections and [filter by keyword ](https://www.linkedin.com/
 #### Other Resources
 - https://remotists.substack.com (Friendly email list for remote jobs)
 - https://www.jobscan.co (To score your resume for ATS/keyword compatibility)
+- [ShadowLink](https://chromewebstore.google.com/detail/enpdmbpeohkfeoodakbjdjgiblgjehih?utm_source=github&utm_medium=list&utm_campaign=job-search-resources) (Free Chrome extension that hides promoted jobs and posts on LinkedIn and tags old and reposted jobs)
 
 ## Other Curated Lists (Information Overload!)
 - [The Ultimate COVID Job Resource Stack](https://docs.google.com/spreadsheets/d/1bbGCingPw5rnUTyC1WFcPq167rKR4ZaAEzm67ozjbds/edit#gid=1484275757 "The Ultimate COVID Job Resource Stack") (Google Doc)
