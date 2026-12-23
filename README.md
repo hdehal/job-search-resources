@@ -70,6 +70,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 - https://hiringcafe.com
 - https://jobsinjs.com
 - https://linkedin.com/jobs :star:
+- https://openingsfirst.com
 - https://reddit.com/r/whodoyouknow
 - https://role.com
 - https://www.theladders.com
