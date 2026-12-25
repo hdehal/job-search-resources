@@ -72,6 +72,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 - https://linkedin.com/jobs :star:
 - https://reddit.com/r/whodoyouknow
 - https://role.com
+- https://sottava.com/jobs
 - https://www.theladders.com
 - https://uiuxdesignerjobs.com
 - https://uiuxjobsboard.com
