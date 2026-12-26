@@ -63,6 +63,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 <img align="right" width="250" src="https://raw.githubusercontent.com/hdehal/job-search-resources/master/images/MessyDoodle.png">
 
 - https://angel.co/jobs :star:
+- https://beeroles.com
 - https://builtin.com/jobs :star:
 - https://diversifytech.co/job-board
 - https://github.com/poteto/hiring-without-whiteboards
