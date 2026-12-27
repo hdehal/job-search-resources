@@ -6,12 +6,11 @@
 Note that there will be some overlap with job postings and websites below. Don't let the information overload discourage you!
 
 ## Macro View of the Job Market
-Remember, you are not alone! Here is a bird's-eye view of the 2020-2026+ job market, layoffs, hiring freezes, as well as [some] companies still actively hiring:
+Remember, you are not alone! Here is a bird's-eye view of the 2020-2027+ job market, layoffs, hiring freezes, etc.:
 - https://bls.gov/cps
 - https://ec.europa.eu/eurostat
 - https://layoffs.fyi/tracker
 - https://levels.fyi/still-hiring
-- https://parachutelist.com
 
 ## Strategies
 #### Numbers Game
@@ -23,7 +22,7 @@ The modern job search is a numbers game. You do not have to be a 100% fit for ea
 #### Modern Job Boards vs. Legacy
 Certain applicant tracking systems (e.g. BrassRing, Taleo, Workday) ask you to upload your resume, while also forcing you to *manually* re-type your entire work history line by line — each application can take 10-20+ minutes (not to mention the carpal tunnel)!
 
-While you should **not** exclude the legacy job boards for their poor UX, the following job boards are significantly *faster* to apply to by merely uploading your resume, checking a few boxes, and clicking submit under 2 minutes! 
+While you should **not** exclude the legacy job boards for their poor UX, the following job boards are significantly *faster* to apply to by merely uploading your resume, checking a few boxes, and clicking submit under 2 minutes!
 
 Apply to these "quick" modern systems first, and then focus on the older, slower systems.
 
