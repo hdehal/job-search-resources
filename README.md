@@ -70,6 +70,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 - https://jobsinjs.com
 - https://linkedin.com/jobs :star:
 - https://reddit.com/r/whodoyouknow
+- https://www.remoet.dev
 - https://role.com
 - https://www.theladders.com
 - https://uiuxdesignerjobs.com
