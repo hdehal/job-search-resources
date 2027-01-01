@@ -94,6 +94,7 @@ Search for jobs directly in Google and setup *email* alerts on the [Google job p
 - https://careervault.io
 - https://designmodo.com/jobs
 - https://findwork.dev
+- https://freshremoteroles.com
 - https://nodesk.co
 - https://remote.com/remote-jobs
 - https://remoteintech.company
